@@ -215,3 +215,15 @@ through `src/split_runner.py`, `src/run_one.py` and `experiments/frames_qwen.sh`
   on the later one.
 - **F-FRC-1. Launch details not recorded.** The 200 test questions were run on GPU 0 only and the other 624 split over
   :8030 / :8031 with 8 workers each, as the chains say; the exact server each question used is not recorded.
+
+## Third snapshot (2026-11-29): source of the query-length figures
+
+`original/FULLDOC_2026-11-29/` (own `MANIFEST.json`; the other snapshots are untouched) holds two files of the original
+working directory, copied unchanged, that document where the search description's query-length figures come from
+(see `results/first_stage/README.md`).
+
+| Original | New | What |
+|---|---|---|
+| `src/eval_first_stage_agentq.py` | not ported | pools the agent-issued queries of `eval100_B_budget10` and `eval100_A_budget10` and scores them; its run folders were not preserved |
+| `src/eval100_e_run.sh` | not ported | an eval100 launcher; its header records that every eval100 run used the same seed-1337 sample |
+
