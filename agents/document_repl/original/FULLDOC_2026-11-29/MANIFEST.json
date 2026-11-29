@@ -1,0 +1,25 @@
+{
+  "created": "2026-11-29T15:39:11+00:00",
+  "files": [
+    {
+      "copy": "FULLDOC/src/eval_first_stage_agentq.py",
+      "source": "FULLDOC:src/eval_first_stage_agentq.py",
+      "sha256": "93b252974d355cb9dba49ae9ede7e8eb1f3963a89874096e2a6fa61720acb87b",
+      "bytes": 4306,
+      "mtime": "2026-09-22T15:39:09"
+    },
+    {
+      "copy": "FULLDOC/src/eval100_e_run.sh",
+      "source": "FULLDOC:src/eval100_e_run.sh",
+      "sha256": "445ae118ed45a856951e07dee18db0b81710987282040c13560a3470a2bece0d",
+      "bytes": 722,
+      "mtime": "2026-09-22T15:39:09"
+    }
+  ],
+  "source_roots": {
+    "FULLDOC": {
+      "git_head": null,
+      "note": "not a git repository; files as on disk"
+    }
+  }
+}
